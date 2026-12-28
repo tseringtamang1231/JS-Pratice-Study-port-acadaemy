@@ -16,7 +16,7 @@ function setPin() {
         if (setpin >= 1000 && setpin <= 9999 && !isNaN(setpin)) {
           console.log("The pin  is" ,setpin);
             pin = prompt("Enter your 4-digit PIN number:");
-            if (setpin === pin) {git
+            if (setpin === pin) {
                 console.log("PIN is correct");
             } else {
                 console.log("Incorrect PIN");
