@@ -43,4 +43,4 @@ PTR
 // Numbebr(prompt("Enter a number: "));
 
 // new key board > it create new object
-// this keyboard is a objects methods to access the object properties and methods or own properties.
+// this keyboard is a objects methods to access the object properties and methods or own properties.        
