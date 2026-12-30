@@ -19,9 +19,11 @@ let students = {
 // let b = { b: 3, c: 4 };
 
 // Object.assign(students, b);
+// console.log(b);
+
 // console.log(students); // Output: { name: "Alice", age: 20, grade: "A", b: 3, c: 4 }
 
-//Object.freeze() - prevents modification of an object
+// Object.freeze() - prevents modification of an object
 // Object.freeze(students);
 // students.age = 25;
 // console.log(students); // Output: { name: "Alice", age: 20, grade: "A", b: 3, c: 4 }
@@ -34,35 +36,33 @@ let students = {
 
 // for in loop 
 // for (let key in students) {
-//   // const element = students[key];
-//   console.log(students.age);
+//   const element = students[key];
+//   console.log(key , element);
 // }
 
 // -give index of the key
-for (const i in Object.keys(students)) {
-    console.log(i);
-    
-}
+// for (const i in Object.keys(students)) {
+//     console.log(i)
+// }
 
 
+// // destructuring  
+// const { name, age, grade } = students;
+// console.log(name, age, grade);
 
-// destructuring  
-const { name, age, grade } = students;
-console.log(name, age, grade);
 
+// // CW
+// let car = {
+//     first:{
+//         name:"toyota",
+//     },
+//     second:{
+//         name:"honda",
+//     },
+// }
 
-// CW
-let car = {
-    first:{
-        name:"toyota",
-    },
-    second:{
-        name:"honda",
-    },
-}
-
-for (let key in car) {
-    console.log(car[key]);
-    car[key].name = car[key].name + " brand";
-    console.log(car[key].name);
-}
+// for (let key in car) {
+//     console.log(car[key]);
+//     car[key].name = car[key].name + " brand";
+//     console.log(car[key].name);
+// }
