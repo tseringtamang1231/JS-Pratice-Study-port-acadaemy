@@ -48,18 +48,18 @@ const book = {
 // - calculateArea() returns the area.
 // - calculatePerimeter() returns the perimeter.
 
-const rectangle = {
-  length: 5,
-  breadth: 10,
-  area: function calculateArea() {
-    return this.length * this.breadth;
-  },
-  perimeter: function calculatePerimeter() {
-    return 2 * (this.length + this.breadth);
-  },
-};
-console.log(rectangle.area());
-console.log(rectangle.perimeter());
+// const rectangle = {
+//   length: 5,
+//   breadth: 10,
+//   area: function calculateArea() {
+//     return this.length * this.breadth;
+//   },
+//   perimeter: function calculatePerimeter() {
+//     return 2 * (this.length + this.breadth);
+//   },
+// };
+// console.log(rectangle.area());
+// console.log(rectangle.perimeter());
 
 // question 4: Display Keys and Values
 
@@ -71,13 +71,52 @@ console.log(rectangle.perimeter());
 // price: 90000
 // color: Black
 
-
 // const mobile ={
 //     brand:"iphone",
 //     model:16,
 //     price:160000,
 //     color:"Blue",
 // }
-// for (const key in mobile) {   
+// for (const key in mobile) {
 // console.log(key,":",mobile[key]);
 // }
+
+// ##Student Result Calculator
+// Create a student object containing name and marks in five subjects.
+// Using a loop:
+// 1. Calculate total marks.
+// 2. Calculate percentage.
+// 3. Find the highest marks.
+// 4. Find the lowest marks.
+// 5. Display the student's result.
+
+const student = {
+  name: "Ram",
+  English: 60,
+  Nepali: 80,
+  Maths: 76,
+  Computer: 80,
+  Account: 50,
+};
+let total_marks = 0;
+let highest = 0 ;
+let lowest =  0;
+let subjects = 5;
+
+for (const key in student) {
+  if (!isNaN(student[key])) total_marks += student[key];
+
+  if (student[key] > highest ){ 
+    highest = student[key]
+  }else {
+    lowest = student[key]
+  }
+}
+const percentage = (total_marks / (subjects * 100)) * 100;
+console.log(" total marks :",total_marks);
+console.log("highest marks :" ,highest);
+console.log("lowest marks :" ,lowest);
+console.log(`Percentage:${percentage.toFixed(2)}%`);
+
+
+
